@@ -19,7 +19,8 @@ const std::map<std::string,std::string> code_and_extension {
     {".cpp","c++"},
     {".c","c"},
     {".a","a"},
-    {".o","o"}
+    {".o","o"},
+    {".zig","zig"}
 };
 
 extern nlohmann::json config_file;
