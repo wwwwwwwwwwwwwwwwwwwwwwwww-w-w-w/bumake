@@ -266,6 +266,7 @@ std::string exec_path = fs::absolute(getExecutablePath()).string();
     add_two_vectors(code_files,getFilesWithExtension(".rs"));
     add_two_vectors(code_files,getFilesWithExtension(".a"));
     add_two_vectors(code_files,getFilesWithExtension(".o"));
+    add_two_vectors(code_files, getFilesWithExtension(".zig"));
     fs::path target_path = fs::current_path() /= "temp";
     fs::create_directories(target_path);
     fs::current_path(target_path);
