@@ -316,7 +316,7 @@ bool has_build_worked {true};
     if(!has_item(cli_arguments,"-makelib") and !(config_file.contains("makelib"))){
 std::string cmd = "g++ -Wl,--start-group " + all_files +
                    " -Wl,--end-group -o " + out_name + " " + apenas_libs(pkg_args) + " " + link_tags;
-   std::cout << "final comand is :" + cmd;
+
                    std::system(cmd.c_str());
     fs::current_path("../");
     if(!copy_from_child_to_current("temp",out_name)){
